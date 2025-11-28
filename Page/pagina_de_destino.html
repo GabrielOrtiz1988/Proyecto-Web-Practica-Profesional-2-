@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es"> <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción a Cursos - Funcional Piky</title> 
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Grenze+Gotisch:wght@100..900&family=Honk&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+        <div class="holder">
+            <img src="../imagen/FB_IMG_1757355424588 - copia.jpg" width="200" alt="Logo de la Academia de Danzas y Actividad Física Funcional Piky">
+            
+            <h1>FUNCIONAL PIKY</h1>
+        </div>
+    </header> <nav>
+        <div class="holder">
+            <ul>
+                <li><a href="galeria.html">Clases y Horarios</a> </li>
+                <li><a href="./pago.html">Realizar Pago</a> </li>
+                <li><a href="#">Inscripción (Actual)</a> </li> </ul>
+        </div>
+    </nav>
+
+    <main class="holder">
+        <div>
+            <img src="Img/Gemini_Generated_Image_j29wmej29wmej29w.png" width="400" alt="Instalaciones del gimnasio o academia Funcional Piky">
+        </div>
+
+        <hr>
+
+        <h2>Formulario de Inscripción a Cursos</h2>
+
+        <form action="/procesar-inscripcion" method="post">
+            
+            <label for="dni-reg">DNI:</label>
+            <input type="number" id="dni-reg" name="dni" required>
+
+            <label for="apellido-reg">Apellido:</label>
+            <input type="text" id="apellido-reg" name="apellido" required>
+        
+            <label for="nombre-reg">Nombre:</label>
+            <input type="text" id="nombre-reg" name="nombre" required>
+
+            <label for="telefono-reg">Teléfono:</label>
+            <input type="tel" id="telefono-reg" name="telefono" required> <label for="fecha_nacimiento-reg">Fecha de Nacimiento:</label>
+            <input type="date" id="fecha_nacimiento-reg" name="fecha_nacimiento" required>
+
+            <label for="curso">Selecciona un Curso:</label>
+            <select id="curso" name="curso" required>
+                <option value="">--Elige un curso--</option>
+                <option value="ritmos_kids">Ritmos Kids (Danza 4-6 años)</option>
+                <option value="ritmos_teenagers">Ritmos Teenagers (Danza 7-12 años)</option>
+                <option value="ritmos_adults">Ritmos Adults</option>
+                <option value="baby_funcional">Baby Funcional</option> <option value="funcional_kids">Funcional Kids</option> <option value="entrenamiento_funcional">Entrenamiento Funcional</option> </select>
+
+            <label for="mensaje">Mensaje Adicional (opcional):</label>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+            <button type="submit">Enviar Inscripción</button>
+        </form>
+
+    </main>
+<footer>
+    <p>Diseñado por Gabiel Ortiz -&copy;2025</p>
+</footer>
+
+</body>
+</html>

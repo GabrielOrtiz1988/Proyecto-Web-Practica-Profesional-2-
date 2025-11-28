@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.holder {
+    max-width: 0 auto; 
+    margin: 0 auto; 
+    padding: 0 15px;
+}
+
+header {
+    background-color: #007bff; 
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header .holder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+header img {
+    border-radius: 50%;
+    border: 4px solid #fff;
+    margin-bottom: 10px;
+    max-width: 120px; 
+    height: auto;
+}
+
+header h1 {
+    font-family: "Honk", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "MORF" 15,
+    "SHLN" 50;
+    font-size: 2.2em;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: #333; 
+}
+
+nav .holder {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    transition: background-color 0.3s;
+    font-family: "Grenze Gotisch", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+nav ul li a:hover {
+    background-color: #0056b3;
+}
+
+body > section, body > aside, body > main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.bienvenidos {
+    background: linear-gradient(150deg, pink);  
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.bienvenidos h2 {
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+
+.columas { 
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+}
+
+.columas div {
+    flex-basis: calc(33.333% - 10px); 
+    text-align: center;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.columas img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.columas img:hover {
+    transform: scale(1.05);
+}
+
+.historia {
+    padding: 30px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+.historia h2 {
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+    text-align: center;
+}
+
+.historia p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+body > main:last-of-type {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.profes, .calendario {
+    flex: 1; 
+    min-width: 300px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profes h2, .calendario h2 {
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: 15px;
+    text-align: center;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+}
+
+.profes img {
+    width: 80px;
+    height: 80px;
+    background-color: #ccc;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+    object-fit: cover;
+}
+
+.profes p {
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-family: "Grenze Gotisch", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.calendario div.calendario {
+    text-align: center;
+}
+
+.calendario label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-family: "Grenze Gotisch", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.calendario input[type="date"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.social-icons {
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.social-icons a img {
+    width: 50px; 
+    height: 50px;
+    border-radius: 50%;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.social-icons a img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* --- Media Query para Responsividad (Móviles) --- */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    nav ul {
+        flex-direction: column; /* La navegación apilada en móviles */
+    }
+
+    .columas {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .columas div {
+        flex-basis: 100%; /* Una imagen por fila en móviles */
+    }
+
+    body > main:last-of-type {
+        flex-direction: column; /* Apilar Profes y Calendario */
+        gap: 20px;
+    }
+}
